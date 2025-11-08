@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Rekayasa Perangkat Lunak</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body id="top">
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="#top">Rekayasa Perangkat Lunak</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Keahlian</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#camera-section" class="nav-link">Deteksi Wajah</a></li>
+            </ul>
+            <div id="clock" class="nav-clock" aria-hidden="false"></div>
+        </div>
+    </nav>
+    <div class="container">
+        <header>
+            <h1>Portfolio Rekayasa Perangkat Lunak</h1>
+            <p>Kami adalah siswa SMK jurusan Rekayasa Perangkat Lunak (RPL). Di sini Kami menampilkan hasil belajar dan proyek praktis yang dibuat selama pembelajaran vokasi — mulai dari tugas pemrograman dasar, pengembangan aplikasi web/mobile, hingga integrasi fitur AI sederhana. Portfolio ini menunjukkan kemampuan teknis sekaligus jiwa kemandirian dan kerja tim yang dibina oleh kurikulum praktik di sekolah, serta kesiapan untuk magang dan berkontribusi pada proyek nyata.</p>
+        </header>
+
+        <section id="about">
+            <h2>Tentang Jurusan</h2>
+            <p>Jurusan Rekayasa Perangkat Lunak di SMK menekankan pembelajaran berbasis praktik yang mempersiapkan siswa untuk langsung bekerja atau melanjutkan ke pendidikan tinggi. Kurikulumnya mencakup desain perangkat lunak, struktur data dan algoritma, pengembangan web dan mobile, basis data, pengujian, serta deployment sederhana. Selain itu, siswa dilatih mengerjakan proyek kelompok, dokumentasi teknis, dan pemecahan masalah nyata — semua ini bertujuan menumbuhkan kemampuan teknis dan soft skill seperti komunikasi, manajemen proyek, dan etika penggunaan teknologi.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Keahlian</h2>
+            <div class="grid">
+                <div class="item">
+                    <h3>Pemrograman</h3>
+                    <p>Praktik intensif dengan bahasa seperti Java, Python, dan JavaScript untuk membuat aplikasi konsol, web, dan skrip otomatisasi. Siswa belajar membuat modul yang terstruktur, menerapkan pola desain sederhana, serta menulis dokumentasi dan unit test untuk memastikan kualitas kode.</p>
+                </div>
+                <div class="item">
+                    <h3>Machine Learning</h3>
+                    <p>Pengenalan konsep machine learning dan penerapannya pada proyek vokasi—misalnya model klasifikasi sederhana untuk deteksi objek atau wajah menggunakan Teachable Machine dan TensorFlow. Fokusnya pada pemahaman workflow (pelabelan data, pelatihan, inferensi) dan integrasi model ke aplikasi web atau desktop.</p>
+                </div>
+                <div class="item">
+                    <h3>Database</h3>
+                    <p>Belajar merancang skema database relasional (MySQL/SQLite) serta penggunaan NoSQL sederhana untuk kebutuhan tertentu. Materi termasuk normalisasi, query CRUD, indexing dasar, dan praktik backup/restore untuk menjaga integritas data aplikasi sekolah dan proyek.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Proyek</h2>
+            <div class="grid">
+                <div class="item">
+                    <h3>Aplikasi Web E-Commerce</h3>
+                    <p>Proyek kelompok yang meniru alur bisnis toko online: katalog produk, keranjang belanja, dan pemrosesan pesanan sederhana. Dikerjakan menggunakan stack yang sesuai pembelajaran (mis. MERN atau kombinasi Node.js + template) untuk melatih pembuatan API, autentikasi pengguna, dan pengelolaan data produk.</p>
+                </div>
+                <div class="item">
+                    <h3>Sistem Deteksi Wajah</h3>
+                    <p>Implementasi model deteksi wajah untuk keperluan presensi atau keamanan sederhana. Proyek ini menggabungkan pengambilan gambar dari webcam, inferensi model (Teachable Machine / TensorFlow Lite), dan UI yang menampilkan hasil deteksi secara real-time — sangat berguna sebagai contoh integrasi AI ringan di lingkungan sekolah.</p>
+                </div>
+                <div class="item">
+                    <h3>Game Mobile</h3>
+                    <p>Membangun game sederhana memakai Unity dan C#, fokus pada logika permainan, input pengguna, dan optimasi ringan agar dapat dijalankan pada perangkat Android entry-level. Proyek ini mengajarkan siklus pembuatan produk mulai dari prototipe hingga rilis internal.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="camera-section">
+            <h2>Fitur Deteksi Wajah (Real-Time)</h2>
+            <p>Kamera akan melakukan deteksi wajah secara real-time untuk demonstrasi fungsi AI di aplikasi vokasi. Jika model mengenali wajah atau pola yang dilatih, nama atau status (mis. &quot;Terdaftar&quot; / &quot;Tidak Dikenal&quot;) akan ditampilkan pada kotak kamera. Fitur ini dibuat sebagai contoh integrasi model ringan untuk keperluan presensi otomatis, keamanan sederhana, atau tugas mata pelajaran. Harap diperhatikan aspek privasi: data wajah yang digunakan idealnya adalah data latihan yang disetujui oleh pemiliknya dan hanya disimpan atau diproses sesuai kebijakan sekolah.</p>
+            <div id="webcam-container">
+                <div id="webcam-box" aria-label="Webcam box">
+                    <div id="label-container" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025
+                 Portfolio Rekayasa Perangkat Lunak. Dibuat dengan effort menggunakan HTML, CSS, dan JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script>
+        const URL = "https://teachablemachine.withgoogle.com/models/xyFBuKaxz/";
+
+        let model, webcam, labelContainer, maxPredictions;
+
+        async function init() {
+            const modelURL = URL + "model.json";
+            const metadataURL = URL + "metadata.json";
+
+            model = await tmImage.load(modelURL, metadataURL);
+            maxPredictions = model.getTotalClasses();
+
+            const flip = true; // Flip kamera horizontal
+            webcam = new tmImage.Webcam(400, 300, flip);
+            await webcam.setup(); // Setup webcam
+            await webcam.play(); // Mulai webcam
+            window.requestAnimationFrame(loop); // Mulai loop deteksi terus-menerus
+
+            // Insert the generated canvas into the boxed webcam area so the label can overlay it
+            const webcamBox = document.getElementById("webcam-box");
+            const labelEl = document.getElementById("label-container");
+            // Insert canvas before the label so label appears on top
+            webcamBox.insertBefore(webcam.canvas, labelEl);
+            labelContainer = labelEl;
+        }
+
+        async function loop() {
+            webcam.update(); // Update frame webcam
+            await predict(); // Lakukan prediksi
+            window.requestAnimationFrame(loop); // Loop lagi untuk deteksi terus-menerus
+        }
+
+        async function predict() {
+            const prediction = await model.predict(webcam.canvas);
+            let highestPrediction = { className: "", probability: 0 };
+
+            // Cari prediksi tertinggi
+            for (let i = 0; i < maxPredictions; i++) {
+                if (prediction[i].probability > highestPrediction.probability) {
+                    highestPrediction = { className: prediction[i].className, probability: prediction[i].probability };
+                }
+            }
+
+            // Tampilkan output berdasarkan probabilitas
+            if (highestPrediction.probability > 0.8) {
+                labelContainer.innerHTML = `<p>Wajah terdeteksi: <strong>${highestPrediction.className}</strong></p>`;
+            } else {
+                labelContainer.innerHTML = "<p>Wajah tidak dikenali. Coba lagi.</p>";
+            }
+        }
+
+        init(); // Inisialisasi saat halaman load
+
+            // Jam Digital Real-Time
+    function updateClock() {
+        const now = new Date();
+        const hours = String(now.getHours()).padStart(2, '0');
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const seconds = String(now.getSeconds()).padStart(2, '0');
+        document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+    </script>
+</body>
+<script>
+
+</script>
+</html>
